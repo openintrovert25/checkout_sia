@@ -1,43 +1,33 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Checkout - Whakapapa</title>
     <link rel="stylesheet" href="checkout.css">
+    <link rel="stylesheet" href="../../components/headers/header.css">
+    <link rel="stylesheet" href="../../components/footers/footer.css">
 </head>
+
 <body>
-    <!-- Header -->
     <header>
-        <nav>
-            <div class="logo">Whakapapa</div>
-            <div class="nav-links">
-                <a href="#home">Home</a>
-                <a href="#about">About</a>
-                <a href="#menu">Menu</a>
-                <a href="#logout">Logout</a>
-                <span class="cart-icon">🛒</span>
-            </div>
-        </nav>
+        <?php include '../../components/headers/header.php'; ?>
     </header>
-
-    <!-- Main Content -->
-    <div class="container">
-        <div class="checkout-header">
-            <div class="checkout-icon">🛒</div>
-            <h1>Checkout</h1>
-        </div>
-
+    <main class="checkout-page">
+        <h1 class="checkout-title">
+            <i class="fa-solid fa-cart-shopping"></i> CHECKOUT
+        </h1>
         <div class="checkout-grid">
             <!-- Left Column -->
-            <div>
+            <div class="checkout-left-column">
                 <!-- Address Section -->
                 <div class="address-section">
                     <div class="section-header">
                         <h2>Address</h2>
                         <button class="edit-btn" onclick="toggleAddressEdit()">Edit</button>
                     </div>
-                    
+
                     <div class="address-display" id="addressDisplay">
                         <p><strong id="displayName">John Doe</strong></p>
                         <p id="displayStreet">Malumet St. Lot 2 Block 156</p>
@@ -71,24 +61,24 @@
                 </div>
 
                 <!-- Payment Method Section -->
-                <div class="payment-section" style="margin-top: 2rem;">
+                <div class="payment-section">
                     <div class="section-header">
                         <h2>Payment Method</h2>
                     </div>
-                    
+
                     <div class="payment-methods">
                         <div class="payment-option" onclick="selectPayment('card', this)">
                             <input type="radio" name="payment" id="card" value="card">
                             <span class="payment-icon">💳</span>
                             <label for="card" class="payment-label">Credit/Debit Card</label>
                         </div>
-                        
+
                         <div class="payment-option" onclick="selectPayment('gcash', this)">
                             <input type="radio" name="payment" id="gcash" value="gcash">
                             <span class="payment-icon">📱</span>
                             <label for="gcash" class="payment-label">Gcash Payment</label>
                         </div>
-                        
+
                         <div class="payment-option" onclick="selectPayment('cod', this)">
                             <input type="radio" name="payment" id="cod" value="cod" checked>
                             <span class="payment-icon">🚚</span>
@@ -107,7 +97,7 @@
             <!-- Right Column - Order Summary -->
             <div class="order-summary">
                 <h2>Order Summary</h2>
-                
+
                 <div class="order-items" id="orderItems">
                     <!-- Items will be dynamically loaded here -->
                 </div>
@@ -146,7 +136,7 @@
                 </div>
             </div>
         </div>
-    </div>
+    </main>
 
     <!-- Success Modal -->
     <div class="modal" id="successModal">
@@ -158,17 +148,11 @@
         </div>
     </div>
 
-    <!-- Footer -->
     <footer>
-        <div class="footer-content">
-            <div>© 2025 Whakapapa.</div>
-            <div class="footer-links">
-                <a href="#privacy">Privacy Policy</a>
-                <a href="#terms">Terms of Service</a>
-            </div>
-        </div>
+        <?php include '../../components/footers/footer.php'; ?>
     </footer>
 
     <script src="checkout.js"></script>
 </body>
+
 </html>

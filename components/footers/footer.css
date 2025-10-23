@@ -1,0 +1,117 @@
+/* footer.CSS */
+
+@import url('../../Pages/index.css');
+
+:root {
+  --footer-height: 120px;
+}
+
+.footer {
+  width: 100vw;
+  min-height: var(--footer-height);
+  background-color: #F5EFE7;
+  color: var(--tg-secondary);
+  text-align: center;
+  padding: 2rem 0 1rem;
+  border-top: 1px solid #e0d5c7;
+  margin-top: auto;
+  box-sizing: border-box;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+}
+
+.footer-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.footer-text {
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+  color: var(--tg-secondary);
+}
+
+.footer-icons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.footer-icons a {
+  color: var(--tg-secondary);
+  transition: color 0.3s ease, transform 0.3s ease;
+  text-decoration: none;
+}
+
+.footer-icons a:hover {
+  color: #7D5353;
+  transform: scale(1.15);
+}
+
+.footer-bottom {
+  border-top: 1px solid #e0d5c7;
+  padding-top: 0.8rem;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: var(--tg-secondary);
+}
+
+.footer-bottom p {
+  margin: 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  :root {
+    --footer-height: 140px;
+  }
+
+  .footer {
+    padding: 1.5rem 0 1rem;
+  }
+
+  .footer-text {
+    font-size: 0.9rem;
+  }
+
+  .footer-icons {
+    gap: 1.25rem;
+    font-size: 1.3rem;
+  }
+
+  .footer-bottom {
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 480px) {
+  :root {
+    --footer-height: 160px;
+  }
+
+  .footer {
+    padding: 1.25rem 0 0.75rem;
+  }
+
+  .footer-text {
+    font-size: 0.85rem;
+    padding: 0 1rem;
+  }
+
+  .footer-icons {
+    gap: 1rem;
+    font-size: 1.2rem;
+  }
+
+  .footer-bottom {
+    font-size: 0.8rem;
+    padding: 0.6rem 1rem 0;
+  }
+}
